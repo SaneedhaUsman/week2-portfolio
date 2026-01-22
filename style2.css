@@ -1,0 +1,324 @@
+.navbar{
+display: flex;
+justify-content: flex-end;
+align-items: center;
+padding: 20px 200px;
+margin-left: 1;
+position: relative,fixed;
+width: 80%;
+top:0px ;
+left: 0px;
+background-color: black;
+color: white;
+position:fixed;
+z-index: 1000}
+ 
+
+
+
+.logo{display: flex;
+    justify-content: flex-start;
+    position: absolute;
+    left: 80px;
+
+
+
+}
+.navbar a{
+color:white;
+text-decoration: none;
+margin-left: 25px;
+font-size: medium;
+font-weight: 800 
+
+}
+.navbar a:hover {
+
+color: blue;
+
+
+}
+
+
+
+
+/* .home{
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+align-items: center;
+min: height 100vh;
+ background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  padding: 40px;
+
+
+} */
+.home {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  /* background-color:  #fff0f3; */
+  
+}
+
+ .text{
+
+/* align-items: center; */
+font-size: 22px;
+
+
+} 
+
+* {
+
+margin: 0;
+ 
+
+
+}
+
+/* .home-content{
+    text-align: center;
+    align-items: center;
+    
+} */
+
+.text p{
+
+    margin-top: 10px;
+}
+
+.image{
+
+    padding-left: 20px;
+
+}
+
+section {
+  padding: 100px 40px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about{
+/* padding: 80px 10%; */
+  /* background-color: #fdecef; */
+
+}
+
+/* .about-content {
+
+background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  
+  
+  gap: 60px;
+
+
+}
+
+.about-content h1{
+
+    font-size: 36px;
+  margin-bottom: 20px;
+  color: #1f1f1f;
+
+} */
+
+
+.about1{
+
+display: flex;
+justify-content: center;
+/* align-items: center; */
+margin-bottom: 30px;
+font-size: 20px;
+  color: #1f1f1f;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+  box-shadow: burlywood;
+  /* border-bottom: 3px solid #00bcd4; */
+  
+
+}
+
+.about-content p{
+
+font-size: large;
+
+
+}
+
+/* we can use both .about h1 and .about-content h1 for the styling below */
+ .about-content h1{
+margin-bottom: 30px;
+ border-bottom: 3px solid #00bcd4; 
+}
+
+.about-tagline{
+
+font-style: italic;
+  color: #666;
+  margin-bottom: 20px;
+  margin-top: 20px;
+
+}
+
+  body {
+
+   background-image: url('data:image/jpeg;base64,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'
+  ); 
+ 
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  background-color: #f0f0f0;
+  min-height: 100vh;
+
+  
+} 
+
+ 
+
+
+
+ .skills1{
+display: flex;
+justify-content: center;
+margin-bottom: 30px;
+font-size: 20px;
+  color: #1f1f1f;
+  /* text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.15);
+  box-shadow: burlywood; */
+}
+ /* body{
+
+  background-image: url(../../Downloads/soft-vintage-gradient-blur-background-with-pastel-colored-well-use-as-studio-room-product-presentation-banner.jpg);
+}  */
+
+ .skills1 h1{
+
+margin-bottom: 30px;
+ border-bottom: 3px solid #00bcd4; 
+
+} 
+
+
+ .skills-container{
+
+display: grid;
+
+  grid-template-columns: repeat(2, 1fr);
+width: 80%;
+   gap: 100px;  
+ justify-content: center; 
+ } 
+
+.skills-box h1{
+margin-bottom: 30px; 
+/* border-bottom: 3px solid #00bcd4; */
+/* color: #00bcd4; */
+ display: flex; 
+ justify-content: center;
+
+
+ } 
+
+ .skills-box ul{
+
+list-style: none;
+
+display: flex;
+flex-direction: column;
+justify-content: center;
+}
+ 
+
+  /* .skills{
+
+padding: 60px 0;
+display: flex;
+justify-content: center;
+
+ }
+
+ .skills h1{
+
+text-align: center;
+font-size: 36px;
+margin-bottom: 40px;
+font-family: "Georgia", serif;
+
+
+ }
+
+ .skills-container{
+
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 30px;
+  width: 80%;
+
+
+ } */ 
+
+  .skills-box2{
+
+display: flex;
+justify-content: center;
+
+ } 
+
+.project1{
+display: flex;
+justify-content: center;
+margin-bottom: 30px;
+ font-size: 20px;
+  color: #1f1f1f; 
+}
+.project1 h1{
+
+margin-bottom: 30px;
+ border-bottom: 3px solid #00bcd4; 
+
+
+}
+
+.project p{
+
+  font-size: large;
+}
+
+.contact1{
+
+  display: flex;
+  justify-content: center;
+   margin-bottom: 30px;
+  font-size: 20px;
+  color: #1f1f1f; 
+}
+
+.contact1 h1{
+  margin-bottom: 30px;
+ border-bottom: 3px solid #00bcd4; 
+
+
+}
+
+.contact p{
+
+font-size: large;
+
+}
+
+
+
+
+
+ 
